@@ -1,0 +1,6 @@
+# Core Python dependencies for Transformer Health Monitoring
+
+pyserial
+pandas
+matplotlib
+streamlit
